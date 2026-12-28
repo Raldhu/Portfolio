@@ -1,5 +1,6 @@
-import React from 'react'
-import { EDUCATION } from '../constants'
+"use client";
+
+import { EDUCATION } from '@/constants'
 import {motion} from "framer-motion"
 
 function Education() {
@@ -30,6 +31,7 @@ function Education() {
                         <h6 className='mb-2 font-semibold'>
                             {education.role}-<span className='text-sm text-purple-100'>{education.company}</span>
                         </h6>
+                        {education.score && <p className='mb-2 text-sm text-purple-300'>{education.score}</p>}
                         <p className='mb-4 text-neutral-400'>{education.description}</p>
                         {/* {education.technologies.map((tech,index)=>(
                             <span key={index}

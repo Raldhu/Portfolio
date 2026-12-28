@@ -1,5 +1,8 @@
-import React from "react";
-import { PROJECTS } from "../constants";
+"use client";
+
+import Image from "next/image";
+import { FaGithub } from "react-icons/fa";
+import { PROJECTS } from "@/constants";
 import { motion } from "framer-motion";
 
 function Project() {
@@ -25,21 +28,34 @@ function Project() {
               transition={{ duration: 1 }}
               className="w-full lg:w-1/4"
             >
-              <img
+              <Image
                 src={project.image}
                 width={250}
-                height={250}
                 alt={project.title}
                 className="mb-6 rounded"
               />
-              {project.downloadLink && (
-                <a
-                  href={project.downloadLink}
-                  download
-                  className='mx-16 mt-4 inline-block rounded bg-purple-500 px-4 py-2 text-white hover:bg-purple-700'>
-                  Website
-                </a>
-              )}
+              <div className="mb-6 flex w-[250px] justify-center gap-3">
+                {project.githubLink && (
+                  <a
+                    href={project.githubLink}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label={`${project.title} on GitHub`}
+                    className="inline-flex items-center gap-2 rounded border border-purple-500 px-4 py-2 text-white hover:bg-purple-700">
+                    <FaGithub aria-hidden />
+                    GitHub
+                  </a>
+                )}
+                {project.downloadLink && (
+                  <a
+                    href={project.downloadLink}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-block rounded border border-purple-500 bg-purple-500 px-4 py-2 text-white hover:bg-purple-700">
+                    Website
+                  </a>
+                )}
+              </div>
             </motion.div>
             <motion.div
               whileInView={{ opacity: 1, x: 0 }}
@@ -53,14 +69,16 @@ function Project() {
                   <li key={idx}>{desc}</li>
                 ))}
               </ul>
+              <div className="flex flex-wrap gap-2">
               {project.technologies.map((tech, index) => (
                 <span
                   key={index}
-                  className="mr-2 rounded bg-neutral-900 px-2 py-1 text-sm font-medium text-purple-900"
+                  className="rounded bg-neutral-900 px-2 py-1 text-sm font-medium text-purple-300"
                 >
                   {tech}
                 </span>
               ))}
+              </div>
               {/* {project.downloadLink && (
                 <a
                   href={project.downloadLink}

@@ -1,9 +1,10 @@
-import React from 'react'
-import { HERO_CONTENT } from '../constants'
-import profilepic from '../assets/photo.jpeg'
-import {delay, motion} from "framer-motion"
+"use client";
 
-const container=(delay)=>({
+import { HERO_CONTENT } from '@/constants'
+import Phone from '@/components/phone/Phone'
+import {motion, type Variants} from "framer-motion"
+
+const container=(delay: number): Variants=>({
   hidden:{x:-100, opacity:0},
   visible:{x:0,
     opacity:1,
@@ -27,7 +28,7 @@ function Hero() {
                    initial="hidden"
                    animate="visible"
                    className='bg-gradient-to-r from-pink-300 via-slate-500 to-purple-500
-                   bg-clip-text text-3xl tracking-tight text-transparent'>Software Engineer</motion.span> 
+                   bg-clip-text text-3xl tracking-tight text-transparent'>Android Developer</motion.span> 
                    <motion.p 
                    variants={container(1)}
                    initial="hidden"
@@ -35,14 +36,14 @@ function Hero() {
                    className="my-2 max-w-xl py-6 font-light tracking-tighter">{HERO_CONTENT}</motion.p>    
                </div> 
             </div>
-            <div className='w-full lg:w-1/2 flex justify-center lg:p-8'>
-               {/* <div className=' flex items-center justify-center'> */}
-                <motion.img
+            <div className='w-full lg:w-1/2 flex justify-center lg:px-8'>
+                <motion.div
                 initial={{x:100,opacity:0}}
                 animate={{x:0,opacity:1}}
                 transition={{duration:1,delay:1.2}}
-                className='w-full sm:w-1/2 lg:w-3/5 m-4 rounded-3xl border-4 border-[#6E6F9B]' src={profilepic} alt=""/>
-               {/* </div> */}
+                className='w-full'>
+                  <Phone />
+                </motion.div>
             </div>
         </div>
     </div>
