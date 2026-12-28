@@ -1,5 +1,6 @@
-import React from 'react'
-import { CONTACT } from '../constants'
+"use client";
+
+import { CONTACT } from '@/constants'
 import {motion} from "framer-motion"
 import { FaEnvelope } from 'react-icons/fa';
 import { MdPhone } from "react-icons/md";

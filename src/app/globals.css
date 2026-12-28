@@ -1,0 +1,38 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  font-family: var(--font-inter), sans-serif;
+}
+
+/* Phone screens: one hue per app, dark tones derived from it. */
+[data-palette] {
+  --screen: oklch(0.19 0.022 var(--hue));
+  --panel: oklch(0.27 0.035 var(--hue));
+  --strong: oklch(0.42 0.07 var(--hue));
+  --accent: oklch(0.78 0.11 var(--hue));
+  --on-accent: oklch(0.2 0.03 var(--hue));
+  --ink: oklch(0.95 0.012 var(--hue));
+  --muted: oklch(0.75 0.03 var(--hue));
+}
+[data-palette="home"] { --hue: 300; }
+[data-palette="dramaflicks"] { --hue: 5; }
+[data-palette="radio"] { --hue: 75; }
+[data-palette="unmix"] { --hue: 190; }
+[data-palette="unmix-offline"] { --hue: 250; }
+[data-palette="recorder"] { --hue: 145; }
+
+@layer components {
+  .no-scrollbar { scrollbar-width: none; }
+  .no-scrollbar::-webkit-scrollbar { display: none; }
+
+  .slider {
+    @apply h-9 w-full cursor-pointer appearance-none bg-transparent;
+    touch-action: none;
+  }
+  .slider::-webkit-slider-runnable-track { @apply h-1.5 rounded-full bg-strong; }
+  .slider::-moz-range-track { @apply h-1.5 rounded-full bg-strong; }
+  .slider::-webkit-slider-thumb { @apply -mt-[7px] h-5 w-5 appearance-none rounded-full bg-accent; }
+  .slider::-moz-range-thumb { @apply h-5 w-5 rounded-full border-0 bg-accent; }
+}
