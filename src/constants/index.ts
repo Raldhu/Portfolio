@@ -4,6 +4,7 @@ import project3 from "@/assets/projects/project-3.jpg";
 import project4 from "@/assets/projects/project-4.jpg";
 import project5 from "@/assets/projects/project-5.png";
 import ticketBooker from "@/assets/projects/ticketbooker.svg";
+import ticketBookerWeb from "@/assets/projects/ticketbooker-web.jpg";
 import whereWasThis from "@/assets/projects/wherewasthis.svg";
 import type {
   Achievement,
@@ -69,9 +70,12 @@ export const SKILLS: SkillGroup[] = [
       "TypeScript",
       "JavaScript",
       "React",
+      "Next.js",
+      "Redux Toolkit",
+      "Three.js",
+      "Tailwind CSS",
       "Node.js",
       "Express",
-      "Redux",
       "SQL",
       "SQLite",
       "PostgreSQL",
@@ -85,6 +89,9 @@ export const SKILLS: SkillGroup[] = [
       "Data Structures & Algorithms",
       "Low-Level Design",
       "Unit Testing",
+      "Playwright",
+      "Docker",
+      "GitHub Actions",
       "Git",
       "Postman",
     ],
@@ -216,6 +223,30 @@ export const EDUCATION: EducationItem[] = [
 ];
 
 export const PROJECTS: ProjectItem[] = [
+  {
+    title: "TicketBooker Web - 3D Seat Booking in the Browser",
+    githubLink: "https://github.com/Raldhu/TicketBooker/tree/main/web",
+    image: ticketBookerWeb,
+    description: [
+      "Built the web version of TicketBooker in React and TypeScript: turn a 3D stadium, open a stand, see the pitch from your seat, then hold it and pay through a test-mode checkout.",
+      "Drew stadiums of up to 25,000 seats with Three.js at about 60 fps on a laptop's built-in graphics, using instanced meshes and drawing only when something changes.",
+      "Kept seats live over WebSockets with RTK Query, on the same server and accounts as the Android app, so a seat taken on a phone shows as taken in the browser at once.",
+      "Added Google, email and guest sign-in, and QR tickets that open without a connection and can be cancelled or sent to a friend.",
+      "Deployed it as a Docker image, with GitHub Actions running unit tests and 19 Playwright browser tests before each release.",
+    ],
+    technologies: [
+      "React",
+      "TypeScript",
+      "Three.js",
+      "Redux Toolkit",
+      "WebSockets",
+      "Tailwind CSS",
+      "Firebase Auth",
+      "Playwright",
+      "Docker",
+    ],
+    downloadLink: "https://ticketbooker-y7uj.onrender.com/",
+  },
   {
     title: "TicketBooker - 3D Stadium Seat Booking",
     githubLink: "https://github.com/Raldhu/TicketBooker",
