@@ -1,7 +1,6 @@
 import crashLens from "@/assets/projects/crashlens.jpg";
 import project1 from "@/assets/projects/project-1.jpg";
 import project2 from "@/assets/projects/project-2.png";
-import project5 from "@/assets/projects/project-5.png";
 import ticketBooker from "@/assets/projects/ticketbooker.svg";
 import ticketBookerWeb from "@/assets/projects/ticketbooker-web.jpg";
 import whereWasThis from "@/assets/projects/wherewasthis.svg";
@@ -15,9 +14,9 @@ import type {
   SkillGroup,
 } from "@/types";
 
-export const HERO_CONTENT = `I am a dedicated Android developer passionate about crafting clean and efficient solutions. Since August 2024, I’ve been building music, radio and video apps at AppSmartz using Kotlin and Java, with ExoPlayer, Room and Android Automotive OS. My own projects span Jetpack Compose, Python, FastAPI, Ktor, React and Node.js, along with AI features like semantic search, RAG and local LLMs. Whether it's crafting intuitive mobile interfaces or optimizing backend systems, I strive to deliver seamless, scalable, and impactful solutions that align with both user expectations and business goals.`;
+export const HERO_CONTENT = `I build Android apps and the web apps and servers that go with them. Since August 2024, I’ve been working on music, radio and video apps at AppSmartz in Kotlin and Java, including unMix, which has over 5 million downloads. In my own projects I cover the Android, web and server sides: TicketBooker books stadium seats in 3D on a phone or in the browser, WhereWasThis finds the exact second something was said in a recording, and CrashLens tracks the crashes and ANRs of Android apps.`;
 
-export const ABOUT_TEXT = ` Hello! I'm Yatin, a versatile software engineer. My journey into coding began with a fascination for building functional and aesthetically pleasing websites. Over the years, I've honed my skills in languages like Java, Kotlin, JavaScript, C++ and SQL, alongside frameworks such as React, Redux, and Node.js.
+export const ABOUT_TEXT = ` Hello! I'm Yatin, a versatile software engineer. My journey into coding began with a fascination for building functional and aesthetically pleasing websites. Today I work on both Android and the web: apps in Kotlin and Jetpack Compose, websites in TypeScript and React, and the servers behind them in Node.js, Ktor and FastAPI. I also use AI where it helps, such as search by meaning, answers from a local LLM and an MCP server for AI assistants.
 
 I thrive on solving complex problems and am passionate about creating seamless user experiences. Whether it's designing responsive interfaces or optimizing database structures, I approach each project with meticulous attention to detail and a focus on scalability and performance.
 
@@ -345,28 +344,6 @@ export const PROJECTS: ProjectItem[] = [
       "Docker",
     ],
     downloadLink: "https://crashlens-deuq.onrender.com/",
-  },
-  {
-    title: "We-Chat",
-    githubLink: "https://github.com/Raldhu/We-Chat",
-    image: project5,
-    description: [
-      "Developed We-Chat using the MERN stack (MongoDB, Express.js, React.js, Node.js), with a responsive UI built with Chakra UI.",
-      "Implemented user authentication with JWT and bcrypt, including a secure logout feature.",
-      "Added user search functionality to find and add users to chats directly from the database.",
-      "Enabled group chat creation and management where the creator becomes the admin, with options to update group names, add/remove users, and allow users to leave the group.",
-      "Utilized Socket.io for real-time messaging and notifications, ensuring instant communication and real-time updates for message recipients.",
-    ],
-    technologies: [
-      "JavaScript",
-      "MongoDB",
-      "Express.js",
-      "React",
-      "Node.js",
-      "ChakraUI",
-      "Socket.io",
-    ],
-    downloadLink: "https://we-chat-tdyc.onrender.com/",
   },
   {
     title: "Cryptonance",
