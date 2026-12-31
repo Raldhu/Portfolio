@@ -10,7 +10,9 @@ const inter = Inter({
 });
 
 export const metadata: Metadata = {
-  title: "My Portfolio",
+  title: "Yatin | Android Developer",
+  description:
+    "Android apps in Kotlin, web apps in React and TypeScript, and the servers behind them. Projects: TicketBooker, WhereWasThis and CrashLens.",
 };
 
 export default function RootLayout({ children }: { children: ReactNode }) {
