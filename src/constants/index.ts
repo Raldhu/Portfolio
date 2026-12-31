@@ -250,6 +250,7 @@ export const PROJECTS: ProjectItem[] = [
       "Docker",
     ],
     downloadLink: "https://ticketbooker-y7uj.onrender.com/",
+    sleeps: true,
   },
   {
     title: "TicketBooker - 3D Stadium Seat Booking",
@@ -320,6 +321,7 @@ export const PROJECTS: ProjectItem[] = [
       "Docker",
     ],
     downloadLink: "https://wherewasthis.onrender.com/",
+    sleeps: true,
   },
   {
     title: "CrashLens - Crash and ANR Reports for Android Apps",
@@ -344,6 +346,7 @@ export const PROJECTS: ProjectItem[] = [
       "Docker",
     ],
     downloadLink: "https://crashlens-deuq.onrender.com/",
+    sleeps: true,
   },
   {
     title: "Cryptonance",

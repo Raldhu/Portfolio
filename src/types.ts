@@ -55,6 +55,8 @@ export interface ProjectItem {
   description: string[];
   technologies: string[];
   downloadLink?: string;
+  /** The website is on a free server that sleeps when nobody uses it. Shows a note under the buttons. */
+  sleeps?: boolean;
   /** Page with the newest release of an Android app. */
   apkLink?: string;
   githubLink?: string;
