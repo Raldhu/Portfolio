@@ -1,11 +1,11 @@
+import crashLens from "@/assets/projects/crashlens.jpg";
 import project1 from "@/assets/projects/project-1.jpg";
 import project2 from "@/assets/projects/project-2.png";
-import project3 from "@/assets/projects/project-3.jpg";
-import project4 from "@/assets/projects/project-4.jpg";
 import project5 from "@/assets/projects/project-5.png";
 import ticketBooker from "@/assets/projects/ticketbooker.svg";
 import ticketBookerWeb from "@/assets/projects/ticketbooker-web.jpg";
 import whereWasThis from "@/assets/projects/wherewasthis.svg";
+import whereWasThisWeb from "@/assets/projects/wherewasthis-web.jpg";
 import type {
   Achievement,
   ContactInfo,
@@ -42,6 +42,8 @@ export const SKILLS: SkillGroup[] = [
       "AdMob & Ad Mediation",
       "Google Play Billing",
       "Android Automotive OS",
+      "Crash & ANR Analysis",
+      "Android Library (SDK) Development",
       "Android Studio",
     ],
   },
@@ -54,8 +56,9 @@ export const SKILLS: SkillGroup[] = [
       "Hybrid Retrieval & Reranking",
       "Whisper",
       "Ollama / Local LLMs",
+      "ONNX Runtime",
       "Prompt Engineering",
-      "MCP",
+      "MCP Servers",
       "Tool Calling",
     ],
   },
@@ -72,6 +75,7 @@ export const SKILLS: SkillGroup[] = [
       "React",
       "Next.js",
       "Redux Toolkit",
+      "TanStack Query",
       "Three.js",
       "Tailwind CSS",
       "Node.js",
@@ -89,6 +93,7 @@ export const SKILLS: SkillGroup[] = [
       "Data Structures & Algorithms",
       "Low-Level Design",
       "Unit Testing",
+      "Vitest",
       "Playwright",
       "Docker",
       "GitHub Actions",
@@ -267,6 +272,7 @@ export const PROJECTS: ProjectItem[] = [
       "SQLite",
       "Firebase Auth",
     ],
+    apkLink: "https://github.com/Raldhu/TicketBooker/releases/latest",
   },
   {
     title: "WhereWasThis - Semantic Search for Audio and Video",
@@ -290,6 +296,55 @@ export const PROJECTS: ProjectItem[] = [
       "Whisper",
       "Ollama",
     ],
+    apkLink: "https://github.com/Raldhu/WhereWasThis/releases/latest",
+  },
+  {
+    title: "WhereWasThis Web - Online Search and MCP Server",
+    githubLink: "https://github.com/Raldhu/WhereWasThis/tree/main/mcp",
+    image: whereWasThisWeb,
+    description: [
+      "Built a web page for WhereWasThis: search by meaning or by exact words, and play the recording from the sentence that matches.",
+      "Put a public demo online with three public-domain recordings. It uses ONNX Runtime instead of PyTorch, so it needs about 200 MB of memory and fits a free server.",
+      "Cut a search on a tenth of a processor from over 20 seconds to about 5, by preparing sentence vectors in advance and reranking fewer passages.",
+      "Wrote an MCP server in TypeScript that lets AI assistants such as Claude search the recordings and answer with exact timestamps.",
+      "Kept the assistant's tools read-only, so a mistake can't delete a recording, and tested the server with 13 automated tests.",
+    ],
+    technologies: [
+      "TypeScript",
+      "Node.js",
+      "MCP",
+      "JavaScript",
+      "Python",
+      "FastAPI",
+      "ONNX Runtime",
+      "PostgreSQL",
+      "Docker",
+    ],
+    downloadLink: "https://wherewasthis.onrender.com/",
+  },
+  {
+    title: "CrashLens - Crash and ANR Reports for Android Apps",
+    githubLink: "https://github.com/Raldhu/CrashLens",
+    image: crashLens,
+    description: [
+      "Built a crash and ANR reporting tool from end to end: a Kotlin SDK sends the reports, a Node.js API groups them into issues, and a React dashboard compares each app version with Google Play's limits.",
+      "Made the SDK catch both kinds of ANR, those that people wait out and those that close the app, and keep reports while the phone is offline.",
+      "Used MongoDB transactions so each report counts exactly once, even when a phone sends it again.",
+      "Cut the slowest 1% of requests from 5.7 s to 0.37 s, with 25 senders at once, by letting each app's reports wait in line instead of colliding in the database.",
+      "Added alerts for new problems, for resolved ones that come back and for a high ANR rate. The online demo uses generated data.",
+    ],
+    technologies: [
+      "TypeScript",
+      "React",
+      "Node.js",
+      "Express",
+      "MongoDB",
+      "TanStack Query",
+      "Tailwind CSS",
+      "Kotlin",
+      "Docker",
+    ],
+    downloadLink: "https://crashlens-deuq.onrender.com/",
   },
   {
     title: "We-Chat",
@@ -336,30 +391,6 @@ export const PROJECTS: ProjectItem[] = [
     ],
     technologies: ["React", "Tailwind CSS", "Solidity"],
     downloadLink: "https://etherangel.netlify.app/",
-  },
-  {
-    title: "Restaurant Website",
-    image: project3,
-    description: [
-      "An UI/UX restaurant website using ReactJS, CSS BEM methodology, and Figma for design inspiration.",
-      "Designed and implemented five sections - Home, About, Menu, Awards, and Contact - ensuring an intuitive user experience.",
-      "Developed a login feature enabling users to book tables, enhancing the restaurant’s online reservation capabilities.",
-      "Ensured seamless access across various devices, optimizing the website for mobile phones and tablets.",
-      "Leveraged ReactJS for interactive functionality, CSS BEM for maintainable and organized styling, and Figma for design prototyping, resulting in an engaging and accessible restaurant website.",
-    ],
-    technologies: ["React", "CSS BEM", "Figma"],
-    downloadLink: "https://restaurant34.netlify.app/",
-  },
-  {
-    title: "Memory Game",
-    image: project4,
-    description: [
-      "Created a visually appealing and responsive game board with card flipping and matching functionality.",
-      "Implemented a timer and scoring system to add challenge and track player progress.",
-      "Utilized CSS animations for enhanced user experience, tested and optimized game for functionality and user feedback",
-    ],
-    technologies: ["HTML", "CSS", "JavaScript"],
-    downloadLink: "https://memorygame-yatin.netlify.app/",
   },
 ];
 

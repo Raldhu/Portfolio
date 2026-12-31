@@ -1,7 +1,7 @@
 "use client";
 
 import Image from "next/image";
-import { FaGithub } from "react-icons/fa";
+import { FaAndroid, FaGithub } from "react-icons/fa";
 import { PROJECTS } from "@/constants";
 import { motion } from "framer-motion";
 
@@ -44,6 +44,17 @@ function Project() {
                     className="inline-flex items-center gap-2 rounded border border-purple-500 px-4 py-2 text-white hover:bg-purple-700">
                     <FaGithub aria-hidden />
                     GitHub
+                  </a>
+                )}
+                {project.apkLink && (
+                  <a
+                    href={project.apkLink}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label={`Get APK for ${project.title}`}
+                    className="inline-flex items-center gap-2 rounded border border-purple-500 bg-purple-500 px-4 py-2 text-white hover:bg-purple-700">
+                    <FaAndroid aria-hidden />
+                    Get APK
                   </a>
                 )}
                 {project.downloadLink && (
