@@ -26,7 +26,7 @@ function Project() {
               whileInView={{ opacity: 1, x: 0 }}
               initial={{ opacity: 0, x: -100 }}
               transition={{ duration: 1 }}
-              className="w-full lg:w-1/4"
+              className="mb-6 w-full lg:w-1/4"
             >
               <Image
                 src={project.image}
@@ -34,7 +34,7 @@ function Project() {
                 alt={project.title}
                 className="mb-6 rounded"
               />
-              <div className="mb-6 flex w-[250px] justify-center gap-3">
+              <div className="flex w-[250px] justify-center gap-3">
                 {project.githubLink && (
                   <a
                     href={project.githubLink}
@@ -67,6 +67,11 @@ function Project() {
                   </a>
                 )}
               </div>
+              {project.sleeps && (
+                <p className="mt-3 w-[250px] text-center text-sm text-neutral-400">
+                  Free server: it may take a minute to wake up. If you see an error, try again.
+                </p>
+              )}
             </motion.div>
             <motion.div
               whileInView={{ opacity: 1, x: 0 }}
