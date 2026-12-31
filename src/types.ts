@@ -55,6 +55,8 @@ export interface ProjectItem {
   description: string[];
   technologies: string[];
   downloadLink?: string;
+  /** Page with the newest release of an Android app. */
+  apkLink?: string;
   githubLink?: string;
 }
 
